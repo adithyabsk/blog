@@ -4,6 +4,7 @@
 _site
 .sass-cache
 *.xml
+!/templates/sitemap.xml
 vendor
 content/notebooks/.ipynb_checkpoints
 .tweet-cache
